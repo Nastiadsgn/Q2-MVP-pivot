@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Databao Q2 Plan</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/theme/black.css" id="theme">
+<style>
+  :root {
+    --r-background-color: #0f1117;
+    --r-main-color: #e2e8f0;
+    --r-heading-color: #f8fafc;
+    --r-link-color: #60a5fa;
+    --accent: #818cf8;
+    --accent2: #34d399;
+    --accent3: #f472b6;
+    --surface: rgba(255,255,255,0.05);
+  }
+  .reveal { font-family: 'Inter', system-ui, -apple-system, sans-serif; font-size: 32px; }
+  .reveal h1 { font-size: 2.2em; font-weight: 800; letter-spacing: -0.02em; }
+  .reveal h2 { font-size: 1.5em; font-weight: 700; color: var(--accent); margin-bottom: 0.6em; }
+  .reveal h3 { font-size: 1.1em; font-weight: 600; color: var(--accent2); margin-bottom: 0.4em; }
+  .reveal ul { text-align: left; margin-left: 0; }
+  .reveal li { margin-bottom: 0.45em; line-height: 1.45; font-size: 0.82em; }
+  .reveal ol li { margin-bottom: 0.4em; }
+  .reveal strong { color: #f8fafc; }
+  .reveal .subtitle { color: #94a3b8; font-size: 0.6em; font-weight: 400; margin-top: 0.3em; }
+  .reveal .pill {
+    display: inline-block; padding: 0.15em 0.6em; border-radius: 999px;
+    font-size: 0.55em; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em;
+    margin-bottom: 0.6em;
+  }
+  .pill-blue { background: rgba(96,165,250,0.15); color: #60a5fa; border: 1px solid rgba(96,165,250,0.3); }
+  .pill-green { background: rgba(52,211,153,0.15); color: #34d399; border: 1px solid rgba(52,211,153,0.3); }
+  .pill-pink { background: rgba(244,114,182,0.15); color: #f472b6; border: 1px solid rgba(244,114,182,0.3); }
+  .pill-amber { background: rgba(251,191,36,0.15); color: #fbbf24; border: 1px solid rgba(251,191,36,0.3); }
+  .card {
+    background: var(--surface); border-radius: 12px; padding: 1em 1.2em;
+    text-align: left; margin: 0.3em 0; border: 1px solid rgba(255,255,255,0.06);
+  }
+  .card h3 { margin-top: 0; }
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0.8em; }
+  .grid-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 0.6em; }
+  .highlight { color: var(--accent); }
+  .highlight-green { color: var(--accent2); }
+  .highlight-pink { color: var(--accent3); }
+  .reveal .flow-step {
+    background: var(--surface); border-left: 3px solid var(--accent);
+    padding: 0.4em 0.8em; margin: 0.3em 0; border-radius: 0 8px 8px 0;
+    font-size: 0.78em; text-align: left;
+  }
+  .reveal .flow-step.green { border-left-color: var(--accent2); }
+  .reveal .flow-step.pink { border-left-color: var(--accent3); }
+  .divider { width: 60px; height: 3px; background: var(--accent); margin: 0.5em auto; border-radius: 2px; }
+  .reveal section { text-align: center; }
+  .reveal .left { text-align: left; }
+  .small { font-size: 0.7em; color: #94a3b8; }
+  .reveal .persona { font-size: 0.75em; color: #cbd5e1; background: var(--surface); display: inline-block; padding: 0.3em 0.8em; border-radius: 8px; }
+  @media print {
+    .reveal .slides section {
+      page-break-after: always;
+    }
+  }
+</style>
+</head>
+<body>
+<div class="reveal">
+<div class="slides">
+
+<!-- TITLE -->
+<section>
+  <h1>Q2 Plan</h1>
+  <div class="subtitle">End-to-end value delivery for Databao</div>
+  <div class="divider" style="margin-top:1em"></div>
+  <p class="small" style="margin-top:1.5em">Building complete user journeys from project setup to daily insights</p>
+</section>
+
+<!-- WHERE WE COME FROM -->
+<section>
+  <span class="pill pill-blue">Context</span>
+  <h2>Where We Are Coming From</h2>
+  <div class="grid-2">
+    <div class="card">
+      <h3>Q4</h3>
+      <ul>
+        <li>Built core technical solution components to evaluate the problem space</li>
+        <li>Learned that customers' main priority is an <strong>end-to-end solution</strong> for business users</li>
+        <li>Building the semantic layer is the initial bottleneck</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Q1</h3>
+      <ul>
+        <li>Integrated solution components</li>
+        <li>Did not pursue a full e2e product because of time constraints</li>
+      </ul>
+    </div>
+  </div>
+  <p style="margin-top:0.8em; font-size:0.85em;">
+    <strong>Q2 Goal:</strong> Build and deliver <span class="highlight">complete e2e user flows</span>
+  </p>
+</section>
+
+<!-- THREE PILLARS OVERVIEW -->
+<section>
+  <span class="pill pill-green">Overview</span>
+  <h2>Three Pillars of Q2</h2>
+  <div class="grid-3">
+    <div class="card" style="border-top: 3px solid var(--accent);">
+      <h3 style="color:var(--accent)">1. Take-off</h3>
+      <p style="font-size:0.7em">Project readiness &mdash; zero to reliable Databao project in minimum time</p>
+    </div>
+    <div class="card" style="border-top: 3px solid var(--accent2);">
+      <h3>2. Data Analysis</h3>
+      <p style="font-size:0.7em">Daily value &mdash; business users get answers where they already work</p>
+    </div>
+    <div class="card" style="border-top: 3px solid var(--accent3);">
+      <h3 style="color:var(--accent3)">3. Self-Improving</h3>
+      <p style="font-size:0.7em">Continuous improvement &mdash; the semantic layer gets better with every question</p>
+    </div>
+  </div>
+</section>
+
+<!-- ======== PILLAR 1: TAKE-OFF ======== -->
+<section>
+  <span class="pill pill-blue">Pillar 1</span>
+  <h1 style="font-size:1.8em">Take-off</h1>
+  <div class="subtitle">Project Readiness</div>
+</section>
+
+<section>
+  <span class="pill pill-blue">Take-off</span>
+  <h2>The Vision</h2>
+  <div class="card left">
+    <p>Data professionals go from <strong>zero to ready</strong> (reliable, accurate) Databao project in the <span class="highlight">shortest amount of time</span> via:</p>
+    <ul>
+      <li>Automated benchmark &amp; semantic layer generation</li>
+      <li>Assisted project configuration</li>
+    </ul>
+    <p style="margin-top:0.6em">Because time to readiness is shorter than other ecosystems <span class="small">(dbt Cloud, Snowflake Semantic Views)</span>, data teams <strong>want to try</strong> our solution.</p>
+  </div>
+</section>
+
+<section>
+  <span class="pill pill-blue">Take-off</span>
+  <h2>Why It Matters</h2>
+  <div class="grid-2">
+    <div class="card">
+      <p style="font-size:0.8em">Companies <strong>don't have</strong> a semantic layer</p>
+    </div>
+    <div class="card">
+      <p style="font-size:0.8em">Data teams lack experience &amp; interest to build a high quality benchmark</p>
+    </div>
+    <div class="card">
+      <p style="font-size:0.8em">Data teams will be <strong>as restrictive</strong> with data access as possible</p>
+    </div>
+    <div class="card">
+      <p style="font-size:0.8em">Teams resist manual effort given high uncertainty — or gravitate towards established vendors</p>
+    </div>
+  </div>
+  <p class="persona" style="margin-top:0.8em">Audience: Data Engineer / Analytics Engineer / Data Team Lead</p>
+</section>
+
+<section>
+  <span class="pill pill-blue">Take-off</span>
+  <h2>Happy Flow</h2>
+  <div class="flow-step">1. Extract knowledge from data assets (DCE)</div>
+  <div class="flow-step">2. Create benchmark with human in the loop</div>
+  <div class="flow-step">3. Generate semantic layer from extracted knowledge to fit benchmark</div>
+  <div class="flow-step">4. Ensure credentials can answer questions</div>
+  <div class="flow-step">5. Test agent locally</div>
+  <div class="flow-step">6. Import project from git &amp; configure secrets on Web service</div>
+  <p class="small" style="margin-top:0.6em">Mostly on <strong>local machine</strong>, some on <strong>Web service</strong></p>
+</section>
+
+<section>
+  <span class="pill pill-blue">Take-off</span>
+  <h2>First Iteration</h2>
+  <div class="card left">
+    <ul>
+      <li><strong>AI-assisted project preparation</strong> where possible; documentation/samples/tools where automation is too complex for Q2</li>
+      <li>Keep it mostly <strong>local inside CLI</strong>; test agent with Streamlit app</li>
+      <li>Ensure smooth flow from CLI-managed project to <strong>Web service</strong> (including service credentials)</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <span class="pill pill-blue">Take-off</span>
+  <h2>Strategic Notes</h2>
+  <div class="card left">
+    <ul>
+      <li>Data professionals are <strong>afraid of banking on the wrong solution</strong> — low effort is key</li>
+      <li>Established ecosystems have an edge (trust, pre-existing access, partial context) — we must <span class="highlight">over-invest on semantic layer generation</span></li>
+      <li>DCE improvements (performance, sources, search) become priorities <strong>only as they block e2e flows</strong></li>
+      <li>Collector expansion is an "infinite game" — strategy: <span class="highlight-green">MCP server first</span>, then OSI converters, then custom collectors only when demand &amp; value are proven</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ======== PILLAR 2: DATA ANALYSIS ======== -->
+<section>
+  <span class="pill pill-green">Pillar 2</span>
+  <h1 style="font-size:1.8em">Data Analysis</h1>
+  <div class="subtitle">Databao Project Adds Daily Value</div>
+</section>
+
+<section>
+  <span class="pill pill-green">Data Analysis</span>
+  <h2>The Vision</h2>
+  <div class="card left">
+    <p>Business users <strong>stay where they are</strong> (Slack) and interact with agents in private chats and channels.</p>
+    <p style="margin-top:0.5em">When they hit limitations (question cannot be answered by semantic layer), it triggers the <span class="highlight-green">self-improving flow</span>.</p>
+  </div>
+</section>
+
+<section>
+  <span class="pill pill-green">Data Analysis</span>
+  <h2>Why It Matters</h2>
+  <div class="card left">
+    <ol>
+      <li>Value is only realized once <strong>business users' questions are answered</strong> — this is the main use case</li>
+      <li>Poor agent interaction (bad UX) may be <strong>indistinguishable</strong> from a poor semantic layer</li>
+      <li>Business user usage is critical to create the <span class="highlight-green">feedback loop</span></li>
+    </ol>
+  </div>
+  <p class="persona" style="margin-top:0.8em">Audience: Stakeholders of data teams — end operators, analysts</p>
+</section>
+
+<section>
+  <span class="pill pill-green">Data Analysis</span>
+  <h2>Happy Flow</h2>
+  <div class="flow-step green">1. Ask question — Drill, Explain, Deep analysis, Monitor, Build report</div>
+  <div class="flow-step green">2. Iterate — Explore visually, Follow-up in Thread</div>
+  <div class="flow-step green">3. Get desired outcome or flag a gap</div>
+  <div class="flow-step green">4. Save (as trusted answer) and Share</div>
+  <div style="margin-top:0.8em">
+    <div class="grid-2">
+      <div class="card"><h3>Slack</h3><p style="font-size:0.7em">Focus on usage in team workflows</p></div>
+      <div class="card"><h3>ChatGPT / Claude</h3><p style="font-size:0.7em">Focus on recall — bring users back</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <span class="pill pill-green">Data Analysis</span>
+  <h2>First Iteration</h2>
+  <div class="card left">
+    <ol>
+      <li>Add bot in Slack connected to Databao project</li>
+      <li>Ask a question in channel or private message</li>
+      <li>Get answer and drill inside Slack UI boundaries</li>
+      <li>Use Slack as a foundation for collaboration (sharing, notifications)</li>
+    </ol>
+  </div>
+</section>
+
+<section>
+  <span class="pill pill-green">Data Analysis</span>
+  <h2>Strategic Aspects</h2>
+  <div class="card left">
+    <ul>
+      <li>Competing with established BI solutions on UI is a <strong>losing proposition</strong> — the gap is huge and the future is not there</li>
+      <li>Instead: build a <span class="highlight-green">simple chat-first experience</span> leveraging Slack as collaboration platform</li>
+      <li>Explore OpenClaw-like workflows for deep analysis, monitoring, and recurrent reports</li>
+      <li>Consider extending beyond metrics to <strong>dashboard/report as code</strong> — approved answers created collaboratively between humans and agents</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ======== PILLAR 3: SELF-IMPROVING ======== -->
+<section>
+  <span class="pill pill-pink">Pillar 3</span>
+  <h1 style="font-size:1.8em">Self-Improving</h1>
+  <div class="subtitle">Continuous Semantic Layer Evolution</div>
+</section>
+
+<section>
+  <span class="pill pill-pink">Self-Improving</span>
+  <h2>The Vision</h2>
+  <div class="card left">
+    <p>The semantic layer <strong>continuously improves</strong> through real usage.</p>
+    <p style="margin-top:0.5em">When business users ask questions the agent cannot answer confidently, gaps are surfaced to data professionals who can <span class="highlight-pink">review, prioritize, and extend</span> with minimal effort.</p>
+    <p style="margin-top:0.5em">Over time, the system learns what matters and the semantic layer <strong>converges toward complete coverage</strong> of actual business needs.</p>
+  </div>
+</section>
+
+<section>
+  <span class="pill pill-pink">Self-Improving</span>
+  <h2>Why It Matters</h2>
+  <div class="grid-2">
+    <div class="card">
+      <p style="font-size:0.78em">No semantic layer is complete on day one — real value comes from <strong>incremental improvement</strong></p>
+    </div>
+    <div class="card">
+      <p style="font-size:0.78em">Without a feedback loop, data teams work blind — building metrics <strong>no one needs</strong></p>
+    </div>
+    <div class="card">
+      <p style="font-size:0.78em">A visible queue of unanswered questions provides <strong>clear ROI justification</strong></p>
+    </div>
+    <div class="card">
+      <p style="font-size:0.78em">Self-improving systems <strong>compound</strong>: each fix makes the next interaction better</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <span class="pill pill-pink">Self-Improving</span>
+  <h2>Triggers &amp; Actions</h2>
+  <div class="grid-2">
+    <div class="card">
+      <h3 style="color:var(--accent3)">Triggers</h3>
+      <ul style="font-size:0.75em">
+        <li>Statistical usage aggregation (volume, success rate, topic clustering)</li>
+        <li>Questions without matching metrics (gap detection)</li>
+        <li>Validated answers (positive signal)</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3 style="color:var(--accent3)">Actions</h3>
+      <ul style="font-size:0.75em">
+        <li>Generate metric suggestion from question pattern + extracted knowledge</li>
+        <li>Create validated answer with human-in-the-loop approval</li>
+        <li>Surface coverage dashboard showing semantic layer "fit" over time</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section>
+  <span class="pill pill-pink">Self-Improving</span>
+  <h2>Example Flow</h2>
+  <p class="small" style="margin-bottom:0.6em">Trigger: question that cannot be confidently answered</p>
+  <div class="flow-step pink">1. Business user asks a question — no matching metric or ambiguous mapping</div>
+  <div class="flow-step pink">2. Agent responds with best effort but flags the gap (or hits guardrail)</div>
+  <div class="flow-step pink">3. Gap logged with context: question, interpretation, frequency</div>
+  <div class="flow-step pink">4. System suggests metric definition or semantic layer extension</div>
+  <div class="flow-step pink">5. Data professional accepts/modifies/rejects via git workflow or web service</div>
+  <div class="flow-step pink">6. Semantic layer updated → future questions answered confidently</div>
+</section>
+
+<section>
+  <span class="pill pill-pink">Self-Improving</span>
+  <h2>First Iteration</h2>
+  <div class="card left">
+    <ol>
+      <li>Focus only on gaps triggered by <strong>unanswerable business user questions</strong> — no usage statistics yet</li>
+      <li><strong>"Suggest metric"</strong> generates a draft PR definition using extracted knowledge + question context</li>
+      <li>Auto-recognize metric pushed as PR → update agent response in Slack once semantic layer is updated</li>
+    </ol>
+  </div>
+</section>
+
+<section>
+  <span class="pill pill-pink">Self-Improving</span>
+  <h2>Strategic Notes</h2>
+  <div class="card left">
+    <ul>
+      <li>Many signals can trigger the self-improving flow — <strong>focus on the simplest</strong> right now</li>
+      <li>Most critical: ensure <span class="highlight-pink">metric definition generation</span> is useful and the approval process is easy</li>
+      <li>Once proven, then add more signals</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ======== WHAT MATTERS NOW ======== -->
+<section>
+  <span class="pill pill-amber">Priorities</span>
+  <h1 style="font-size:1.6em">What Matters Now</h1>
+  <div class="divider"></div>
+  <div class="card left" style="margin-top:0.8em">
+    <ol>
+      <li style="font-size:0.85em"><strong>Keep it simple.</strong> Minimal features that work e2e. We need a baseline for delivering value and improving later.</li>
+      <li style="font-size:0.85em"><strong>Take shortcuts.</strong> Aggressive segmentation choices. Add complexity later.<br><span class="small">E.g. customers must have Slack, provide an Anthropic key, and more.</span></li>
+      <li style="font-size:0.85em"><strong>Not everything for production now.</strong> RBAC, SSO, etc. will be the next step.</li>
+    </ol>
+  </div>
+</section>
+
+<!-- END -->
+<section>
+  <h1>Q2</h1>
+  <p style="font-size:0.9em; color:#94a3b8; margin-top:0.5em">Build complete e2e user flows.<br>Keep it simple. Ship it.</p>
+</section>
+
+</div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.js"></script>
+<script>
+Reveal.initialize({
+  hash: true,
+  controls: true,
+  progress: true,
+  slideNumber: 'c/t',
+  overview: true,
+  keyboard: true,
+  transition: 'slide',
+  transitionSpeed: 'default',
+  backgroundTransition: 'fade',
+  center: true,
+  width: 1280,
+  height: 720,
+  margin: 0.08,
+});
+</script>
+</body>
+</html>
